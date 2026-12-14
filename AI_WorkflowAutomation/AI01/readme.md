@@ -26,6 +26,8 @@ The workflow:
 - Stores new rates in Google Sheets
 - Prevents duplicates
 - Sends email notifications for exceptions
+<img width="1357" height="756" alt="image" src="https://github.com/user-attachments/assets/29f80605-b61e-4f97-a935-e2508c430567" />
+<img width="528" height="234" alt="image" src="https://github.com/user-attachments/assets/c200bd91-f0fe-4c3a-a24d-c3f87718aa0c" />
 
 ---
 
@@ -51,8 +53,11 @@ The workflow:
 ## Business Impact
 
 ✅ Eliminated manual exchange rate tracking
+
 ✅ Improved month-end reconciliation accuracy
+
 ✅ Enabled date-based currency conversion
+
 ✅ Reduced reporting discrepancies caused by forex fluctuations
 
 ---
